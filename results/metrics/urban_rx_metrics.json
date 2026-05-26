@@ -1,0 +1,21 @@
+{
+  "roc_auc": 0.9906545496618389,
+  "average_precision": 0.425048517428524,
+  "best_threshold": 0.10526593029499054,
+  "true_positive": 67,
+  "false_positive": 680,
+  "true_negative": 9253,
+  "false_negative": 0,
+  "detection_rate": 1.0,
+  "false_alarm_rate": 0.0684586731098359,
+  "anomaly_pixels": 67,
+  "total_pixels": 10000,
+  "dataset": "ABU Urban-1",
+  "model": "RX Detector",
+  "image_shape": [
+    100,
+    100,
+    204
+  ],
+  "regularization": 1e-06
+}

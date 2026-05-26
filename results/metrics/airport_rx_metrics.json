@@ -1,0 +1,21 @@
+{
+  "roc_auc": 0.8220852498196248,
+  "average_precision": 0.10115990957257415,
+  "best_threshold": 0.05281078815460205,
+  "true_positive": 102,
+  "false_positive": 2050,
+  "true_negative": 7806,
+  "false_negative": 42,
+  "detection_rate": 0.7083333333333334,
+  "false_alarm_rate": 0.20799512987012986,
+  "anomaly_pixels": 144,
+  "total_pixels": 10000,
+  "dataset": "ABU Airport-1",
+  "model": "RX Detector",
+  "image_shape": [
+    100,
+    100,
+    205
+  ],
+  "regularization": 1e-06
+}

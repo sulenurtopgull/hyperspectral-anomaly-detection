@@ -1,0 +1,7 @@
+data/*.mat
+results/scores/*.npy
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+venv/

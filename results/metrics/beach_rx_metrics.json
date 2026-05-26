@@ -1,0 +1,21 @@
+{
+  "roc_auc": 0.9807205616906908,
+  "average_precision": 0.4404904888663384,
+  "best_threshold": 0.042196713387966156,
+  "true_positive": 18,
+  "false_positive": 600,
+  "true_negative": 21881,
+  "false_negative": 1,
+  "detection_rate": 0.9473684210526315,
+  "false_alarm_rate": 0.026689204216894268,
+  "anomaly_pixels": 19,
+  "total_pixels": 22500,
+  "dataset": "ABU Beach-1",
+  "model": "RX Detector",
+  "image_shape": [
+    150,
+    150,
+    188
+  ],
+  "regularization": 1e-06
+}
